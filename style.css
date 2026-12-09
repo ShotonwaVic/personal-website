@@ -98,7 +98,7 @@ header{
     width: 80vw;
     height: fit-content;
     box-sizing: border-box;
-    background: var(--color);
+    /* background: var(--color); */
     display: flex;
     align-items: center;
     justify-content: space-between;
@@ -140,7 +140,7 @@ header{
         border-radius: 5mm;
         font-family: poppins;
         font-size: 16px;
-        color: white;
+        color: var(--white);
         text-decoration: none;
       }
       .item:hover {
@@ -1643,6 +1643,17 @@ footer {
 }
 
 @media(max-width:1048px){
+
+  header{
+        padding-left: 50px;
+        padding-right: 50px;
+    .menu {
+      width: 100%;
+
+  }
+  .item{
+      font-size: 15px;
+  }}
   main{
     flex-direction: column;
     width:100%;
@@ -1694,6 +1705,11 @@ footer {
 
 }
     @media screen and (max-width: 768px) {
+
+        header{
+        padding-left: 15px;
+        padding-right: 15px;
+    }
         .menu {
           flex-direction: column;
         }
@@ -1800,6 +1816,11 @@ footer {
 
 
 @media (max-width: 480px) {
+
+          header{
+        padding-left: 5px;
+        padding-right: 5px;
+    }
     main{
           padding-left: 0px;
           padding-right: 0px;}
